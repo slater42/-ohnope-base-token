@@ -1,0 +1,2 @@
+# -ohnope-base-token
+Memecoin
